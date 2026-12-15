@@ -28,6 +28,6 @@
     "calibrated_prior_depth_scale": "read from the current input initialization.json"
   },
   "default_method_config": "configs/scenes/nerf_synthetic/pnfsurf_ambisur/lego.method.json",
-  "default_method_config_sha256": "3f0c480e7fe35cc6fadf4eec32c20485c35f3607afb669a79114cdd9375da588",
+  "default_method_config_sha256": "2d2c5666fff39b3e5ef1d925784a081cbed0cbf701915c1ed941a03839f0edb7",
   "backbone": "ambisur"
 }

@@ -205,20 +205,15 @@ class OptimizationParams(ParamGroup):
         # PNF is only meaningful after the AbsGS point set has stopped
         # changing.  The default densification schedule ends at 15k.
         self.pnfsurf_start_iter = 15_000
-        # PNF is a diagnostic/ablation field by default.  Training-time
-        # coupling must be explicitly scheduled after validating graph
-        # support; otherwise stale or mixed-surface graph targets can move
-        # Gaussian centers away from PGSR's photometric/depth optimum.
-        self.pnfsurf_coupling_start_iter = 30_001
+        # Enable coupling and projective losses when field inference starts.
+        self.pnfsurf_coupling_start_iter = 15_000
         self.pnfsurf_field_refresh = "15000,22000,28000"
-        # Pixel-space projective losses are disabled by default.  They remain
-        # available as an explicit ablation via --pnfsurf_projective_start_iter.
-        self.pnfsurf_projective_start_iter = 30_001
+        self.pnfsurf_projective_start_iter = 15_000
         # Update the PNF field every iteration after pnfsurf_start_iter. Existing
         # edges are reweighted from current positions; the kNN topology is
         # rebuilt when accumulated displacement reaches the configured gate.
         self.pnfsurf_refresh_every_iter = False
-        self.pnfsurf_realtime_solver_steps = 1
+        self.pnfsurf_realtime_solver_steps = 200
         self.pnfsurf_topology_position_threshold = 0.25
         self.pnfsurf_topology_max_interval = 100
         self.pnfsurf_solver_max_steps = 200
@@ -228,14 +223,14 @@ class OptimizationParams(ParamGroup):
         # meet the configured residual tolerance instead of silently accepting
         # a max-step iterate.
         self.pnfsurf_require_convergence = False
-        self.pnfsurf_axis_ramp_iters = 2_000
+        self.pnfsurf_axis_ramp_iters = 5_000
         self.pnfsurf_beta_s = 0.20
         self.pnfsurf_beta_t = 0.10
         self.pnfsurf_beta_q = 0.10
         self.pnfsurf_projective_render = True
         self.pnfsurf_lambda_axis = 0.05
         self.pnfsurf_lambda_tan = 0.01
-        self.pnfsurf_lambda_sv_proj = 0.05
+        self.pnfsurf_lambda_sv_proj = 0.10
         self.pnfsurf_lambda_mv_proj = 0.05
         self.pnfsurf_confidence_threshold = 0.20
         # Optional uncertainty-aware reweighting of PGSR's existing normal

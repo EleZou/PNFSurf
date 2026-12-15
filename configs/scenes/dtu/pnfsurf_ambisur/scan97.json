@@ -30,6 +30,6 @@
     "calibrated_prior_depth_scale": "read from the current input initialization.json"
   },
   "default_method_config": "configs/scenes/dtu/pnfsurf_ambisur/scan97.method.json",
-  "default_method_config_sha256": "79c98edf93e5c55500ab6b94c7b7be350924217008a2cfc618c451c3e078d823",
+  "default_method_config_sha256": "100b4334bb605706d9a7bdc2c7ec621d272919d570fc89c71d400c6627d0406a",
   "backbone": "ambisur"
 }

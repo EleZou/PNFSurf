@@ -28,6 +28,6 @@
     "calibrated_prior_depth_scale": "read from the current input initialization.json"
   },
   "default_method_config": "configs/scenes/nerf_synthetic/pnfsurf_pgsr/lego.method.json",
-  "default_method_config_sha256": "1b8ed57e9dd8206812eb4acf9efcc664c88b68a04ed95e3c2781b7b0e7aeca59",
+  "default_method_config_sha256": "61ddbd95e09e55cefe602bd4cb36e33ae296b48239ae741bea09d4d1f4a53142",
   "backbone": "pgsr"
 }

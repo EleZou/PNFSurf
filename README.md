@@ -38,6 +38,12 @@ export PNFSURF_DATA_DIR="$PWD/pnfsurf_cache"
 - NeRF-Synthetic downloads the images and camera poses. Run `bash run_nerf_synthetic.sh --prepare-gt` to fetch public sources and verify all eight evaluation meshes. The first run needs internet access and downloads about 752 MB. Later runs reuse the verified meshes. [Mesh files and sources](DATASETS.md#nerf-synthetic-reference-meshes)
 - Place the calibrated Tanks and Temples scenes in `$PNFSURF_DATA_DIR/datasets/tnt/` and the Mip-NeRF 360 scenes in `$PNFSURF_DATA_DIR/datasets/mip360/`. See `DATASETS.md` for data sources and directory layouts.
 
+## Training settings
+
+The dataset scripts train for 30,000 iterations. Starting at iteration 15,000, both backbones update the field at every step with 16 candidate neighbors. The axis and tangent weights increase linearly to 0.05 and 0.01 over 5,000 updates. The depth-normal and cross-view weights stay at 0.10 and 0.05.
+
+For the original release settings, see commit `312180d`. The revised recipes retain the original stopping criterion and data preparation, including COLMAP initialization and the AmbiSuR DA2 depth branch on Mip-NeRF 360.
+
 ## Run a dataset
 
 Choose one command. Each runs both backbones on all configured scenes, exports the meshes and computes the metrics. Add `--plan` to preview the run.

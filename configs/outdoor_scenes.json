@@ -20,11 +20,11 @@
       "recipes": {
         "ambisur": {
           "path": "configs/scenes/tnt/ambisur/barn.method.json",
-          "sha256": "eff4b5a6abb181e342d3ccb989d740a5509de63cc99cf78d749f0a709ef369d5"
+          "sha256": "977517130dc000c4615630e63fc2806f7bcadc5140952431707d5aacd0460c0e"
         },
         "pgsr": {
           "path": "configs/scenes/tnt/pgsr/barn.method.json",
-          "sha256": "24b2a3e202576b8a71cdb5ee3a61a338a50137ac7bd9733ae096988927b16f3c"
+          "sha256": "106f281d7fd2b2eee303a81270b4288ff669aadaf2df821760cfd42f60a83623"
         }
       }
     },
@@ -48,11 +48,11 @@
       "recipes": {
         "ambisur": {
           "path": "configs/scenes/tnt/ambisur/caterpillar.method.json",
-          "sha256": "84b1b797dba15e5062e6a057832aabc194053c29c64ce870c0bddddad3370a82"
+          "sha256": "28050ea295f61f2240a938224d215ec3424de1ec2004c8f9f97c4810dbe9e806"
         },
         "pgsr": {
           "path": "configs/scenes/tnt/pgsr/caterpillar.method.json",
-          "sha256": "24b2a3e202576b8a71cdb5ee3a61a338a50137ac7bd9733ae096988927b16f3c"
+          "sha256": "106f281d7fd2b2eee303a81270b4288ff669aadaf2df821760cfd42f60a83623"
         }
       }
     },
@@ -76,11 +76,11 @@
       "recipes": {
         "ambisur": {
           "path": "configs/scenes/tnt/ambisur/courthouse.method.json",
-          "sha256": "84b1b797dba15e5062e6a057832aabc194053c29c64ce870c0bddddad3370a82"
+          "sha256": "28050ea295f61f2240a938224d215ec3424de1ec2004c8f9f97c4810dbe9e806"
         },
         "pgsr": {
           "path": "configs/scenes/tnt/pgsr/courthouse.method.json",
-          "sha256": "24b2a3e202576b8a71cdb5ee3a61a338a50137ac7bd9733ae096988927b16f3c"
+          "sha256": "106f281d7fd2b2eee303a81270b4288ff669aadaf2df821760cfd42f60a83623"
         }
       }
     },
@@ -104,11 +104,11 @@
       "recipes": {
         "ambisur": {
           "path": "configs/scenes/tnt/ambisur/ignatius.method.json",
-          "sha256": "43e3b788574349300635290c2f164ae6e5aa472483138f1ac6949420368f54e5"
+          "sha256": "28050ea295f61f2240a938224d215ec3424de1ec2004c8f9f97c4810dbe9e806"
         },
         "pgsr": {
           "path": "configs/scenes/tnt/pgsr/ignatius.method.json",
-          "sha256": "24b2a3e202576b8a71cdb5ee3a61a338a50137ac7bd9733ae096988927b16f3c"
+          "sha256": "106f281d7fd2b2eee303a81270b4288ff669aadaf2df821760cfd42f60a83623"
         }
       }
     },
@@ -132,11 +132,11 @@
       "recipes": {
         "ambisur": {
           "path": "configs/scenes/tnt/ambisur/meetingroom.method.json",
-          "sha256": "ac78e9e08327b9af5815876f10846d776ee7ce3ece2b296daee2ac501eb81d36"
+          "sha256": "ccdaf97ad744dda4b02216ae1af0f3991b79b86f2c29ea218a42a8da0e131bcd"
         },
         "pgsr": {
           "path": "configs/scenes/tnt/pgsr/meetingroom.method.json",
-          "sha256": "24b2a3e202576b8a71cdb5ee3a61a338a50137ac7bd9733ae096988927b16f3c"
+          "sha256": "106f281d7fd2b2eee303a81270b4288ff669aadaf2df821760cfd42f60a83623"
         }
       }
     },
@@ -160,11 +160,11 @@
       "recipes": {
         "ambisur": {
           "path": "configs/scenes/tnt/ambisur/truck.method.json",
-          "sha256": "43e3b788574349300635290c2f164ae6e5aa472483138f1ac6949420368f54e5"
+          "sha256": "28050ea295f61f2240a938224d215ec3424de1ec2004c8f9f97c4810dbe9e806"
         },
         "pgsr": {
           "path": "configs/scenes/tnt/pgsr/truck.method.json",
-          "sha256": "24b2a3e202576b8a71cdb5ee3a61a338a50137ac7bd9733ae096988927b16f3c"
+          "sha256": "106f281d7fd2b2eee303a81270b4288ff669aadaf2df821760cfd42f60a83623"
         }
       }
     }
@@ -189,11 +189,11 @@
       "recipes": {
         "pgsr": {
           "path": "configs/scenes/mip360/pgsr/bicycle.method.json",
-          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+          "sha256": "1440d1866ea8af640a3b0e41f85db643ee8e5c7a9d3ff40b13f4d70edec13f7b"
         },
         "ambisur": {
           "path": "configs/scenes/mip360/ambisur/bicycle.method.json",
-          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+          "sha256": "08eaf284a90976064c82dc4b411d1c6193169820ce8e67ef1b413ac29e64c46f"
         }
       }
     },
@@ -216,11 +216,11 @@
       "recipes": {
         "pgsr": {
           "path": "configs/scenes/mip360/pgsr/bonsai.method.json",
-          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+          "sha256": "1440d1866ea8af640a3b0e41f85db643ee8e5c7a9d3ff40b13f4d70edec13f7b"
         },
         "ambisur": {
           "path": "configs/scenes/mip360/ambisur/bonsai.method.json",
-          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+          "sha256": "08eaf284a90976064c82dc4b411d1c6193169820ce8e67ef1b413ac29e64c46f"
         }
       }
     },
@@ -243,11 +243,11 @@
       "recipes": {
         "pgsr": {
           "path": "configs/scenes/mip360/pgsr/counter.method.json",
-          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+          "sha256": "1440d1866ea8af640a3b0e41f85db643ee8e5c7a9d3ff40b13f4d70edec13f7b"
         },
         "ambisur": {
           "path": "configs/scenes/mip360/ambisur/counter.method.json",
-          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+          "sha256": "08eaf284a90976064c82dc4b411d1c6193169820ce8e67ef1b413ac29e64c46f"
         }
       }
     },
@@ -270,11 +270,11 @@
       "recipes": {
         "pgsr": {
           "path": "configs/scenes/mip360/pgsr/flowers.method.json",
-          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+          "sha256": "1440d1866ea8af640a3b0e41f85db643ee8e5c7a9d3ff40b13f4d70edec13f7b"
         },
         "ambisur": {
           "path": "configs/scenes/mip360/ambisur/flowers.method.json",
-          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+          "sha256": "08eaf284a90976064c82dc4b411d1c6193169820ce8e67ef1b413ac29e64c46f"
         }
       }
     },
@@ -297,11 +297,11 @@
       "recipes": {
         "pgsr": {
           "path": "configs/scenes/mip360/pgsr/garden.method.json",
-          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+          "sha256": "1440d1866ea8af640a3b0e41f85db643ee8e5c7a9d3ff40b13f4d70edec13f7b"
         },
         "ambisur": {
           "path": "configs/scenes/mip360/ambisur/garden.method.json",
-          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+          "sha256": "08eaf284a90976064c82dc4b411d1c6193169820ce8e67ef1b413ac29e64c46f"
         }
       }
     },
@@ -324,11 +324,11 @@
       "recipes": {
         "pgsr": {
           "path": "configs/scenes/mip360/pgsr/kitchen.method.json",
-          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+          "sha256": "1440d1866ea8af640a3b0e41f85db643ee8e5c7a9d3ff40b13f4d70edec13f7b"
         },
         "ambisur": {
           "path": "configs/scenes/mip360/ambisur/kitchen.method.json",
-          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+          "sha256": "08eaf284a90976064c82dc4b411d1c6193169820ce8e67ef1b413ac29e64c46f"
         }
       }
     },
@@ -351,11 +351,11 @@
       "recipes": {
         "pgsr": {
           "path": "configs/scenes/mip360/pgsr/room.method.json",
-          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+          "sha256": "1440d1866ea8af640a3b0e41f85db643ee8e5c7a9d3ff40b13f4d70edec13f7b"
         },
         "ambisur": {
           "path": "configs/scenes/mip360/ambisur/room.method.json",
-          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+          "sha256": "08eaf284a90976064c82dc4b411d1c6193169820ce8e67ef1b413ac29e64c46f"
         }
       }
     },
@@ -378,11 +378,11 @@
       "recipes": {
         "pgsr": {
           "path": "configs/scenes/mip360/pgsr/stump.method.json",
-          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+          "sha256": "1440d1866ea8af640a3b0e41f85db643ee8e5c7a9d3ff40b13f4d70edec13f7b"
         },
         "ambisur": {
           "path": "configs/scenes/mip360/ambisur/stump.method.json",
-          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+          "sha256": "08eaf284a90976064c82dc4b411d1c6193169820ce8e67ef1b413ac29e64c46f"
         }
       }
     },
@@ -405,11 +405,11 @@
       "recipes": {
         "pgsr": {
           "path": "configs/scenes/mip360/pgsr/treehill.method.json",
-          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+          "sha256": "1440d1866ea8af640a3b0e41f85db643ee8e5c7a9d3ff40b13f4d70edec13f7b"
         },
         "ambisur": {
           "path": "configs/scenes/mip360/ambisur/treehill.method.json",
-          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+          "sha256": "08eaf284a90976064c82dc4b411d1c6193169820ce8e67ef1b413ac29e64c46f"
         }
       }
     }

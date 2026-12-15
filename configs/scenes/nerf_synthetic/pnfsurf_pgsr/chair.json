@@ -28,6 +28,6 @@
     "calibrated_prior_depth_scale": "read from the current input initialization.json"
   },
   "default_method_config": "configs/scenes/nerf_synthetic/pnfsurf_pgsr/chair.method.json",
-  "default_method_config_sha256": "7801cbe81621cff085c8eb4e35d78b5b6ed0681de24586f2eca984f9a63b9102",
+  "default_method_config_sha256": "dbbaa454d53c8245556aa4f1d3346039e07c97fce2ca7e6701b6bf5312caa6f0",
   "backbone": "pgsr"
 }

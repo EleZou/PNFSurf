@@ -28,6 +28,6 @@
     "calibrated_prior_depth_scale": "read from the current input initialization.json"
   },
   "default_method_config": "configs/scenes/nerf_synthetic/pnfsurf_ambisur/ship.method.json",
-  "default_method_config_sha256": "c1e557a8bc84883c25cc62f9a0c49297d9bf4b790cf8ed3858c49e571fda6dad",
+  "default_method_config_sha256": "ec510a48dde2e3b097419b1a4cd1730b23f7a0097689d73a98bff9a03084b207",
   "backbone": "ambisur"
 }

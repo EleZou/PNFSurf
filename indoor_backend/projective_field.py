@@ -246,7 +246,7 @@ class ProjectiveSurfaceField:
         self.refresh_iterations = tuple(sorted({
             int(item.strip()) for item in refresh_text.split(",") if item.strip()
         }))
-        self.projective_start_iteration = int(getattr(opt, "pnfsurf_projective_start_iter", 30_001))
+        self.projective_start_iteration = int(getattr(opt, "pnfsurf_projective_start_iter", 15_000))
         self.refresh_every_iteration = bool(getattr(opt, "pnfsurf_refresh_every_iter", False))
         self.field_update_interval = int(getattr(opt, 'pnfsurf_field_update_interval', 1))
         self.sync_loss_with_field = bool(getattr(opt,'pnfsurf_sync_loss_with_field',False))
@@ -254,7 +254,7 @@ class ProjectiveSurfaceField:
             raise ValueError('pnfsurf_field_update_interval must be positive')
         if self.field_update_interval > 1 and not self.refresh_every_iteration:
             raise ValueError('A periodic field interval requires --pnfsurf_refresh_every_iter')
-        self.realtime_solver_steps = max(int(getattr(opt, "pnfsurf_realtime_solver_steps", 1)), 1)
+        self.realtime_solver_steps = max(int(getattr(opt, "pnfsurf_realtime_solver_steps", 200)), 1)
         self.topology_position_threshold = max(
             float(getattr(opt, "pnfsurf_topology_position_threshold", 0.25)), 0.0
         )
@@ -263,7 +263,7 @@ class ProjectiveSurfaceField:
         )
 
         self.solver_max_steps = max(int(getattr(opt, "pnfsurf_solver_max_steps", 200)), 1)
-        self.solver_tolerance = float(getattr(opt, "pnfsurf_solver_tol", 1e-5))
+        self.solver_tolerance = float(getattr(opt, "pnfsurf_solver_tol", 1e-4))
         self.lambda_img = float(getattr(opt, 'pnfsurf_lambda_img', 0.0))
         self.image_min_alpha = float(getattr(opt, 'pnfsurf_img_min_alpha', .5))
         self.image_gpu_budget_mb = int(getattr(opt, 'pnfsurf_img_gpu_budget_mb', 6144))
@@ -305,7 +305,7 @@ class ProjectiveSurfaceField:
         # accumulation and keeps the exact eigh PSD projection. Topology uses
         # exact CPU cKDTree neighbors followed by GPU gating/compaction.
         self.require_convergence = bool(getattr(opt, "pnfsurf_require_convergence", False))
-        self.axis_ramp_iterations = max(int(getattr(opt, "pnfsurf_axis_ramp_iters", 2_000)), 0)
+        self.axis_ramp_iterations = max(int(getattr(opt, "pnfsurf_axis_ramp_iters", 5_000)), 0)
 
         self.beta_s = float(getattr(opt, "pnfsurf_beta_s", 0.20))
         self.beta_t = float(getattr(opt, "pnfsurf_beta_t", 0.10))
@@ -332,7 +332,7 @@ class ProjectiveSurfaceField:
 
         self.lambda_axis = float(getattr(opt, "pnfsurf_lambda_axis", 0.05))
         self.lambda_tan = float(getattr(opt, "pnfsurf_lambda_tan", 0.01))
-        self.lambda_sv_proj = float(getattr(opt, "pnfsurf_lambda_sv_proj", 0.05))
+        self.lambda_sv_proj = float(getattr(opt, "pnfsurf_lambda_sv_proj", 0.10))
         self.lambda_mv_proj = float(getattr(opt, "pnfsurf_lambda_mv_proj", 0.05))
         self.confidence_threshold = float(getattr(opt, "pnfsurf_confidence_threshold", 0.20))
         self.confidence_reweight_normals = bool(

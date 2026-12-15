@@ -28,6 +28,6 @@
     "calibrated_prior_depth_scale": "read from the current input initialization.json"
   },
   "default_method_config": "configs/scenes/nerf_synthetic/pnfsurf_pgsr/mic.method.json",
-  "default_method_config_sha256": "b05dae61e28435efa1b0e885babe10de78e7759dae7342ad365847745299af95",
+  "default_method_config_sha256": "68e38d92b235679418eab31bc5099babc59ba8ddecb2c7934751892fd7ab487a",
   "backbone": "pgsr"
 }

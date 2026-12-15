@@ -201,31 +201,31 @@
     "replica": {
       "pgsr": {
         "path": "configs/scenes/replica/pgsr.method.json",
-        "sha256": "7e6949720a560cc8fff550f49a817e022b7337e4383ac7761ca1501b806ad3c6"
+        "sha256": "fd894a3966917eaec42fad1cda746c3c1897d084fcb645bd3d674fece4d417b5"
       },
       "ambisur": {
         "path": "configs/scenes/replica/ambisur.method.json",
-        "sha256": "9da16567846ebf245798d53935fd735fe89011738d9f5228391d1c8b1cfc76ca"
+        "sha256": "7e4783a0fc2554a4cdae88026ac7db84883eb68753412824ae2badf02d1d9f44"
       }
     },
     "scannetpp": {
       "pgsr": {
         "path": "configs/scenes/scannetpp/pgsr.method.json",
-        "sha256": "7e6949720a560cc8fff550f49a817e022b7337e4383ac7761ca1501b806ad3c6"
+        "sha256": "fd894a3966917eaec42fad1cda746c3c1897d084fcb645bd3d674fece4d417b5"
       },
       "ambisur": {
         "path": "configs/scenes/scannetpp/ambisur.method.json",
-        "sha256": "9da16567846ebf245798d53935fd735fe89011738d9f5228391d1c8b1cfc76ca"
+        "sha256": "7e4783a0fc2554a4cdae88026ac7db84883eb68753412824ae2badf02d1d9f44"
       }
     },
     "mushroom": {
       "pgsr": {
         "path": "configs/scenes/mushroom/pgsr.method.json",
-        "sha256": "7e6949720a560cc8fff550f49a817e022b7337e4383ac7761ca1501b806ad3c6"
+        "sha256": "fd894a3966917eaec42fad1cda746c3c1897d084fcb645bd3d674fece4d417b5"
       },
       "ambisur": {
         "path": "configs/scenes/mushroom/ambisur.method.json",
-        "sha256": "9da16567846ebf245798d53935fd735fe89011738d9f5228391d1c8b1cfc76ca"
+        "sha256": "7e4783a0fc2554a4cdae88026ac7db84883eb68753412824ae2badf02d1d9f44"
       }
     }
   }

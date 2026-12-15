@@ -30,6 +30,6 @@
     "calibrated_prior_depth_scale": "read from the current input initialization.json"
   },
   "default_method_config": "configs/scenes/dtu/pnfsurf_pgsr/scan24.method.json",
-  "default_method_config_sha256": "2fe5b387232de0686c418b6ed7a2bd57f671b394862c5470a08214bba1e9e670",
+  "default_method_config_sha256": "63fc3d01ef9c37d9cff6e2dbc8026bb3fbc20f5f79acc429826e098ddd64acc4",
   "backbone": "pgsr"
 }

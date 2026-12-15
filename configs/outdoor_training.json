@@ -14,8 +14,8 @@
   "pnfsurf_refresh_every_iter": true,
   "pnfsurf_field_update_interval": 1,
   "pnfsurf_sync_loss_with_field": true,
-  "pnfsurf_lambda_axis": 0.025,
-  "pnfsurf_lambda_tan": 0.005,
+  "pnfsurf_lambda_axis": 0.05,
+  "pnfsurf_lambda_tan": 0.01,
   "pnfsurf_lambda_sv_proj": 0.1,
   "pnfsurf_lambda_mv_proj": 0.05,
   "pnfsurf_lambda_img": 0.05
