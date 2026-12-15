@@ -1,0 +1,21 @@
+# Isolated DA3 environment; torch/torchvision CUDA wheels installed separately.
+numpy==1.26.4
+scipy==1.13.1
+Pillow==10.4.0
+opencv-python-headless==4.10.0.84
+plyfile==1.1.2
+trimesh==4.4.9
+addict==2.4.0
+matplotlib==3.9.4
+einops==0.8.1
+huggingface-hub==0.36.2
+safetensors==0.8.0
+omegaconf==2.3.0
+evo==1.31.1
+e3nn==0.5.1
+imageio==2.37.0
+moviepy==1.0.3
+pillow-heif==0.18.0
+pycolmap==3.10.0
+tqdm==4.67.1
+# xformers and gsplat are optional for DA3; standard PyTorch inference is used.

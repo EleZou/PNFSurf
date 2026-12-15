@@ -1,0 +1,35 @@
+{
+  "dataset": "dtu",
+  "method": "PNFSurf",
+  "scene": "scan55",
+  "checkpoint": 29000,
+  "reconstruction": {
+    "depth_pipeline": "legacy_uint16",
+    "voxel_size": 0.002,
+    "sdf_trunc": 0.004,
+    "max_depth": 5.0,
+    "num_cluster": 1,
+    "smooth_iterations": 24,
+    "taubin_lambda": 0.5,
+    "taubin_mu": -0.53,
+    "voxel_factor": 1.0,
+    "truncation_factor": 1.0,
+    "depth_offset": 0.0,
+    "cleanup": "official AmbiSuR connected components and cleanup before smoothing"
+  },
+  "default_initialization": {
+    "DA3_only": false,
+    "DA3_points": 50000,
+    "COLMAP_seed_merge": true,
+    "COLMAP_filter": "quality and DTU ObsMask",
+    "use_DTU_ObsMask": true,
+    "masked_training_losses": false,
+    "confidence_percentile": 20,
+    "random_seed": 42,
+    "chunk_size": 64,
+    "calibrated_prior_depth_scale": "read from the current input initialization.json"
+  },
+  "default_method_config": "configs/scenes/dtu/pnfsurf_pgsr/scan55.method.json",
+  "default_method_config_sha256": "9651d82eb48d0d5fff1257013c00c74972552ed8968998b896039107ed95c8a1",
+  "backbone": "pgsr"
+}

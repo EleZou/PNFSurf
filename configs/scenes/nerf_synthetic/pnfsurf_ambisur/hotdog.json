@@ -1,0 +1,33 @@
+{
+  "dataset": "nerf_synthetic",
+  "method": "PNFSurf",
+  "scene": "hotdog",
+  "checkpoint": 29000,
+  "reconstruction": {
+    "depth_pipeline": "float32",
+    "voxel_size": 0.003610705624683761,
+    "sdf_trunc": 0.014588709594681858,
+    "max_depth": 5.7083417278257755,
+    "smooth_iterations": 0,
+    "taubin_lambda": 0.5,
+    "taubin_mu": -0.53,
+    "voxel_factor": 0.7425000000000002,
+    "truncation_factor": 0.75,
+    "cleanup": "preserve all components; remove degenerate/duplicate triangles and unreferenced vertices"
+  },
+  "default_initialization": {
+    "DA3_only": true,
+    "DA3_points": 50000,
+    "COLMAP_seed_merge": false,
+    "COLMAP_filter": "not merged into Synthetic seed",
+    "use_DTU_ObsMask": false,
+    "masked_training_losses": false,
+    "confidence_percentile": 20.0,
+    "random_seed": 42,
+    "chunk_size": 64,
+    "calibrated_prior_depth_scale": "read from the current input initialization.json"
+  },
+  "default_method_config": "configs/scenes/nerf_synthetic/pnfsurf_ambisur/hotdog.method.json",
+  "default_method_config_sha256": "1f7f7dc938434eafc03b083f4827ada939df7d2f0155326bce7bba0ea344705b",
+  "backbone": "ambisur"
+}

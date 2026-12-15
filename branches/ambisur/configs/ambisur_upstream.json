@@ -1,0 +1,13 @@
+{
+  "upstream": "https://github.com/Fictionarry/AmbiSuR",
+  "commit": "88d64054f53e0eba9ce49198282edf4a67fc8ca8",
+  "base_pnfsurf_commit": "c79b5d1",
+  "initialization": "unchanged PNFSurf",
+  "source_sha256": {
+    "train.py": "00129e693490d6c31b14b7c2ed278d7aa34e58448d8df006f7ff079eb1fb4c2d",
+    "arguments/__init__.py": "658de21a893dd39c80ed27078fd08319a3a6a6d32904102faea2905bade9b3f9",
+    "gaussian_renderer/__init__.py": "bacf13a7fe13dd313dda54783d9804094ec9d9fc6402bb5f41afba553cba4a38",
+    "scene/gaussian_model.py": "47aeda084b51fda2b2c05339c321367da5435f08862b0152d296c150da327c85",
+    "utils/loss_utils.py": "2c39b02c334968fcb91873243b112b863352f73c923fb947bce22aab99735711"
+  }
+}

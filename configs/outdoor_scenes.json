@@ -1,0 +1,417 @@
+{
+  "tnt": {
+    "Barn": {
+      "views": 410,
+      "train_views": 410,
+      "test_views": 0,
+      "tau": 0.01,
+      "initialization": {
+        "chunk_size": 110,
+        "da3_max_points": 500000,
+        "confidence_percentile": 20.0,
+        "random_seed": 42,
+        "colmap_point_filter": "none"
+      },
+      "input": {
+        "resolution": 2,
+        "ncc_scale": 0.5,
+        "data_device": "cuda"
+      },
+      "recipes": {
+        "ambisur": {
+          "path": "configs/scenes/tnt/ambisur/barn.method.json",
+          "sha256": "eff4b5a6abb181e342d3ccb989d740a5509de63cc99cf78d749f0a709ef369d5"
+        },
+        "pgsr": {
+          "path": "configs/scenes/tnt/pgsr/barn.method.json",
+          "sha256": "24b2a3e202576b8a71cdb5ee3a61a338a50137ac7bd9733ae096988927b16f3c"
+        }
+      }
+    },
+    "Caterpillar": {
+      "views": 383,
+      "train_views": 383,
+      "test_views": 0,
+      "tau": 0.005,
+      "initialization": {
+        "chunk_size": 110,
+        "da3_max_points": 500000,
+        "confidence_percentile": 20.0,
+        "random_seed": 42,
+        "colmap_point_filter": "none"
+      },
+      "input": {
+        "resolution": 2,
+        "ncc_scale": 0.5,
+        "data_device": "cuda"
+      },
+      "recipes": {
+        "ambisur": {
+          "path": "configs/scenes/tnt/ambisur/caterpillar.method.json",
+          "sha256": "84b1b797dba15e5062e6a057832aabc194053c29c64ce870c0bddddad3370a82"
+        },
+        "pgsr": {
+          "path": "configs/scenes/tnt/pgsr/caterpillar.method.json",
+          "sha256": "24b2a3e202576b8a71cdb5ee3a61a338a50137ac7bd9733ae096988927b16f3c"
+        }
+      }
+    },
+    "Courthouse": {
+      "views": 1106,
+      "train_views": 1106,
+      "test_views": 0,
+      "tau": 0.025,
+      "initialization": {
+        "chunk_size": 110,
+        "da3_max_points": 500000,
+        "confidence_percentile": 20.0,
+        "random_seed": 42,
+        "colmap_point_filter": "none"
+      },
+      "input": {
+        "resolution": 2,
+        "ncc_scale": 0.5,
+        "data_device": "cpu"
+      },
+      "recipes": {
+        "ambisur": {
+          "path": "configs/scenes/tnt/ambisur/courthouse.method.json",
+          "sha256": "84b1b797dba15e5062e6a057832aabc194053c29c64ce870c0bddddad3370a82"
+        },
+        "pgsr": {
+          "path": "configs/scenes/tnt/pgsr/courthouse.method.json",
+          "sha256": "24b2a3e202576b8a71cdb5ee3a61a338a50137ac7bd9733ae096988927b16f3c"
+        }
+      }
+    },
+    "Ignatius": {
+      "views": 263,
+      "train_views": 263,
+      "test_views": 0,
+      "tau": 0.003,
+      "initialization": {
+        "chunk_size": 110,
+        "da3_max_points": 500000,
+        "confidence_percentile": 20.0,
+        "random_seed": 42,
+        "colmap_point_filter": "none"
+      },
+      "input": {
+        "resolution": 2,
+        "ncc_scale": 0.5,
+        "data_device": "cuda"
+      },
+      "recipes": {
+        "ambisur": {
+          "path": "configs/scenes/tnt/ambisur/ignatius.method.json",
+          "sha256": "43e3b788574349300635290c2f164ae6e5aa472483138f1ac6949420368f54e5"
+        },
+        "pgsr": {
+          "path": "configs/scenes/tnt/pgsr/ignatius.method.json",
+          "sha256": "24b2a3e202576b8a71cdb5ee3a61a338a50137ac7bd9733ae096988927b16f3c"
+        }
+      }
+    },
+    "Meetingroom": {
+      "views": 371,
+      "train_views": 371,
+      "test_views": 0,
+      "tau": 0.01,
+      "initialization": {
+        "chunk_size": 110,
+        "da3_max_points": 500000,
+        "confidence_percentile": 20.0,
+        "random_seed": 42,
+        "colmap_point_filter": "none"
+      },
+      "input": {
+        "resolution": 2,
+        "ncc_scale": 0.5,
+        "data_device": "cuda"
+      },
+      "recipes": {
+        "ambisur": {
+          "path": "configs/scenes/tnt/ambisur/meetingroom.method.json",
+          "sha256": "ac78e9e08327b9af5815876f10846d776ee7ce3ece2b296daee2ac501eb81d36"
+        },
+        "pgsr": {
+          "path": "configs/scenes/tnt/pgsr/meetingroom.method.json",
+          "sha256": "24b2a3e202576b8a71cdb5ee3a61a338a50137ac7bd9733ae096988927b16f3c"
+        }
+      }
+    },
+    "Truck": {
+      "views": 251,
+      "train_views": 251,
+      "test_views": 0,
+      "tau": 0.005,
+      "initialization": {
+        "chunk_size": 110,
+        "da3_max_points": 500000,
+        "confidence_percentile": 20.0,
+        "random_seed": 42,
+        "colmap_point_filter": "none"
+      },
+      "input": {
+        "resolution": 2,
+        "ncc_scale": 0.5,
+        "data_device": "cuda"
+      },
+      "recipes": {
+        "ambisur": {
+          "path": "configs/scenes/tnt/ambisur/truck.method.json",
+          "sha256": "43e3b788574349300635290c2f164ae6e5aa472483138f1ac6949420368f54e5"
+        },
+        "pgsr": {
+          "path": "configs/scenes/tnt/pgsr/truck.method.json",
+          "sha256": "24b2a3e202576b8a71cdb5ee3a61a338a50137ac7bd9733ae096988927b16f3c"
+        }
+      }
+    }
+  },
+  "mip360": {
+    "bicycle": {
+      "views": 194,
+      "train_views": 169,
+      "test_views": 25,
+      "colmap_sha256": {
+        "cameras.bin": "b908dd62c1ef207f7966db0956756472f792b8bb767d33b46aac3ef7935d8051",
+        "images.bin": "221c3603bba44917e831c95e8baed550755739ab8b1338db46350b040d54b425",
+        "points3D.bin": "a1dc6129b58d1d76d49c482e163ef5a87c34a0d21c42ccdfc64723ad67782f44"
+      },
+      "split_sha256": "ef57d0336fd4013a458b2ff13b071cdeb39f90367859c9b09dd2648bcc2d8782",
+      "input": {
+        "resolution": 4,
+        "ncc_scale": 1.0,
+        "data_device": "cpu"
+      },
+      "group": "outdoor",
+      "recipes": {
+        "pgsr": {
+          "path": "configs/scenes/mip360/pgsr/bicycle.method.json",
+          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+        },
+        "ambisur": {
+          "path": "configs/scenes/mip360/ambisur/bicycle.method.json",
+          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+        }
+      }
+    },
+    "bonsai": {
+      "views": 292,
+      "train_views": 255,
+      "test_views": 37,
+      "colmap_sha256": {
+        "cameras.bin": "7f46e171740e11b5320bd59b3510db9cb689449aab6110d04fe0082605578008",
+        "images.bin": "63defb91a82457edaec0b589fb400b37804d74173b0e859bae3e4eec38b67044",
+        "points3D.bin": "6c2789533492ccf00fa3f177d49ef39ec5f492bbd93bffd7c3295593b2ddf74a"
+      },
+      "split_sha256": "d18006a1a5031e4942319ea32043f04f8ff917d51107a7dce305af099bcb08e8",
+      "input": {
+        "resolution": 2,
+        "ncc_scale": 1.0,
+        "data_device": "cuda"
+      },
+      "group": "indoor",
+      "recipes": {
+        "pgsr": {
+          "path": "configs/scenes/mip360/pgsr/bonsai.method.json",
+          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+        },
+        "ambisur": {
+          "path": "configs/scenes/mip360/ambisur/bonsai.method.json",
+          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+        }
+      }
+    },
+    "counter": {
+      "views": 240,
+      "train_views": 210,
+      "test_views": 30,
+      "colmap_sha256": {
+        "cameras.bin": "ab164f2053cca128cc86ddc5a44a7831238ba38c039e508ed9276a168a9db8da",
+        "images.bin": "b32fc828de395bb7f4445d82ead15c1f27067b479dfdd8338788ea2e541957fd",
+        "points3D.bin": "1554c1df3569ea8526e272247f4e55215e80dfeb2c34e31e4bff46f4287600e3"
+      },
+      "split_sha256": "1af54ee110fb26fe8372ac1935870223c55f0ef6a64200af8b88bf134d83d251",
+      "input": {
+        "resolution": 2,
+        "ncc_scale": 1.0,
+        "data_device": "cuda"
+      },
+      "group": "indoor",
+      "recipes": {
+        "pgsr": {
+          "path": "configs/scenes/mip360/pgsr/counter.method.json",
+          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+        },
+        "ambisur": {
+          "path": "configs/scenes/mip360/ambisur/counter.method.json",
+          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+        }
+      }
+    },
+    "flowers": {
+      "views": 173,
+      "train_views": 151,
+      "test_views": 22,
+      "colmap_sha256": {
+        "cameras.bin": "8e60dbcd9ed56ce4e1e589a0f9b843f16abc230470f17c4caf261e03c59ea932",
+        "images.bin": "d6f164e8b8e3cc607b85ebafbb50d0ae953916435b2a8522080ae29fb8ad33d2",
+        "points3D.bin": "b5f7b0468532cf9de9c2083949a807ea53da8cb45a933d4a41b0c5035d7cf129"
+      },
+      "split_sha256": "66ecfdf8e3dbb9b00e7511ec6df17409a7b9df7414db17f32a3218ce56f53adf",
+      "input": {
+        "resolution": 4,
+        "ncc_scale": 1.0,
+        "data_device": "cuda"
+      },
+      "group": "outdoor",
+      "recipes": {
+        "pgsr": {
+          "path": "configs/scenes/mip360/pgsr/flowers.method.json",
+          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+        },
+        "ambisur": {
+          "path": "configs/scenes/mip360/ambisur/flowers.method.json",
+          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+        }
+      }
+    },
+    "garden": {
+      "views": 185,
+      "train_views": 161,
+      "test_views": 24,
+      "colmap_sha256": {
+        "cameras.bin": "8472cc1a821db10de24155a120abfacec9268c39b562b924f8993ca0e0f299e4",
+        "images.bin": "9490fc63d509ab5bcff3d85771402dd6c623809dbf0fa250a05a29bb3cea8c41",
+        "points3D.bin": "be52e343ad059bbfce00e2b22d397de75dad2d6f1ac7cf359b1b926c2b0482c8"
+      },
+      "split_sha256": "a7477e31a3967d44e15de12816db13b28b7410c056b5222187145de559095923",
+      "input": {
+        "resolution": 4,
+        "ncc_scale": 1.0,
+        "data_device": "cuda"
+      },
+      "group": "outdoor",
+      "recipes": {
+        "pgsr": {
+          "path": "configs/scenes/mip360/pgsr/garden.method.json",
+          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+        },
+        "ambisur": {
+          "path": "configs/scenes/mip360/ambisur/garden.method.json",
+          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+        }
+      }
+    },
+    "kitchen": {
+      "views": 279,
+      "train_views": 244,
+      "test_views": 35,
+      "colmap_sha256": {
+        "cameras.bin": "2c948396bdae5e0ab794fd27a7278ea5bed26257dd8972e90de3c4dd42c86baf",
+        "images.bin": "3d5f076e455e891a881d4e7f9af1b487e762408e601b062f3986dde88f3fca2a",
+        "points3D.bin": "99a549ee60d392a69d515a3d58ebdbc4e079efb43e3222931c003f31fb6e8cff"
+      },
+      "split_sha256": "ca39d58ff47f3fdb9201f3305aeef7700e173259ac6de0decfc3eefbc6be0b7b",
+      "input": {
+        "resolution": 2,
+        "ncc_scale": 1.0,
+        "data_device": "cuda"
+      },
+      "group": "indoor",
+      "recipes": {
+        "pgsr": {
+          "path": "configs/scenes/mip360/pgsr/kitchen.method.json",
+          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+        },
+        "ambisur": {
+          "path": "configs/scenes/mip360/ambisur/kitchen.method.json",
+          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+        }
+      }
+    },
+    "room": {
+      "views": 311,
+      "train_views": 272,
+      "test_views": 39,
+      "colmap_sha256": {
+        "cameras.bin": "affcfac9e8af524b36c6acdffa6d0bb19a1c3c05833f40d2453e28083058b0ba",
+        "images.bin": "92833c78b3f0ddc41e7027b573e201f2527b9945a0d693f3e866f4769d6f03c4",
+        "points3D.bin": "4ea0421ea8c34430f594c5428d3673f3aabf5e4fb657695e9579faefe62f2c8d"
+      },
+      "split_sha256": "a186702cf68ffabd1a7a097e57fe5906fec517f77250d9c204a4cb34ecb0c50f",
+      "input": {
+        "resolution": 2,
+        "ncc_scale": 1.0,
+        "data_device": "cuda"
+      },
+      "group": "indoor",
+      "recipes": {
+        "pgsr": {
+          "path": "configs/scenes/mip360/pgsr/room.method.json",
+          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+        },
+        "ambisur": {
+          "path": "configs/scenes/mip360/ambisur/room.method.json",
+          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+        }
+      }
+    },
+    "stump": {
+      "views": 125,
+      "train_views": 109,
+      "test_views": 16,
+      "colmap_sha256": {
+        "cameras.bin": "d9fdb186c02022586779781eb65d78bdacfe3fe9ff694c20c41a4db83b1882a5",
+        "images.bin": "cfb445d82380a83fdcc8cc5e3159f43ae8ecfcb9e1b7aa2aa44b824338131df6",
+        "points3D.bin": "498e63ce55be137101c451ad8f9cd58cc46af8a4e93f911e20f76171ffef96be"
+      },
+      "split_sha256": "dd893041274cad2f8547ce6748b66bb25d6d934b6363ea74de9fd9c2eecd0800",
+      "input": {
+        "resolution": 4,
+        "ncc_scale": 1.0,
+        "data_device": "cuda"
+      },
+      "group": "outdoor",
+      "recipes": {
+        "pgsr": {
+          "path": "configs/scenes/mip360/pgsr/stump.method.json",
+          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+        },
+        "ambisur": {
+          "path": "configs/scenes/mip360/ambisur/stump.method.json",
+          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+        }
+      }
+    },
+    "treehill": {
+      "views": 141,
+      "train_views": 123,
+      "test_views": 18,
+      "colmap_sha256": {
+        "cameras.bin": "6ac4a07bff0e7621a5de484ca2a8e38d0045b495615c0dc44291f832cbf825d6",
+        "images.bin": "5a115e672e5b336e31fe28897aabc9f6e3e9a15c11af79e549aad18b87548f20",
+        "points3D.bin": "cc59c21726e105d86154213b34675380fe2141f25645896fed6624b83b4d6c8a"
+      },
+      "split_sha256": "7002687b64b80dba87fb314acd73ef6e5f0cfb90dacfc4896068b93f403f2026",
+      "input": {
+        "resolution": 4,
+        "ncc_scale": 1.0,
+        "data_device": "cuda"
+      },
+      "group": "outdoor",
+      "recipes": {
+        "pgsr": {
+          "path": "configs/scenes/mip360/pgsr/treehill.method.json",
+          "sha256": "fa8b329bb2bb38d45ce8debd8022a29fee373b885c089508aec0115728e86414"
+        },
+        "ambisur": {
+          "path": "configs/scenes/mip360/ambisur/treehill.method.json",
+          "sha256": "909b51a6662a021e3e0bb74a812010dfcf0a5b9fcf7e48ba9e4b6359f32b147a"
+        }
+      }
+    }
+  }
+}

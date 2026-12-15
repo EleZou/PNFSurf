@@ -1,0 +1,35 @@
+{
+  "dataset": "dtu",
+  "method": "PNFSurf",
+  "scene": "scan110",
+  "checkpoint": 30000,
+  "reconstruction": {
+    "depth_pipeline": "float32",
+    "voxel_size": 0.0025,
+    "sdf_trunc": 0.003,
+    "max_depth": 5.0,
+    "num_cluster": 1,
+    "smooth_iterations": 4,
+    "taubin_lambda": 0.5,
+    "taubin_mu": -0.53,
+    "voxel_factor": 1.25,
+    "truncation_factor": 1.0,
+    "depth_offset": 0.0,
+    "cleanup": "official AmbiSuR connected components and cleanup before smoothing"
+  },
+  "default_initialization": {
+    "DA3_only": true,
+    "DA3_points": 50000,
+    "COLMAP_seed_merge": false,
+    "COLMAP_filter": "quality and DTU ObsMask",
+    "use_DTU_ObsMask": true,
+    "masked_training_losses": false,
+    "confidence_percentile": 20,
+    "random_seed": 42,
+    "chunk_size": 64,
+    "calibrated_prior_depth_scale": "read from the current input initialization.json"
+  },
+  "default_method_config": "configs/scenes/dtu/pnfsurf_ambisur/scan110.method.json",
+  "default_method_config_sha256": "ebeb004ada0c51e46224ab1bc3ee0407e585b9180c3d456dd32512509cf4ffc7",
+  "backbone": "ambisur"
+}

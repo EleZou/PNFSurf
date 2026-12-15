@@ -1,0 +1,10 @@
+name: pnfsurf
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip=24.2
+  - setuptools=75.1.0
+  - wheel=0.44.0
+  # CUDA nvcc 11.8 and the NVIDIA driver are system prerequisites.
+  # After creating this environment, run PNFSURF_PYTHON=python bash setup.sh.

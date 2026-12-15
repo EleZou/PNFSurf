@@ -1,0 +1,22 @@
+{
+  "exposure_policy": "off",
+  "exposure_compensation": false,
+  "pnfsurf": true,
+  "pnfsurf_legacy": false,
+  "pnfsurf_unsigned_only": false,
+  "pnfsurf_disable_radiance": false,
+  "pnfsurf_disable_axis": false,
+  "pnfsurf_disable_tan": false,
+  "pnfsurf_start_iter": 15000,
+  "pnfsurf_coupling_start_iter": 15000,
+  "pnfsurf_projective_start_iter": 15000,
+  "pnfsurf_projective_render": true,
+  "pnfsurf_refresh_every_iter": true,
+  "pnfsurf_field_update_interval": 1,
+  "pnfsurf_sync_loss_with_field": true,
+  "pnfsurf_lambda_axis": 0.025,
+  "pnfsurf_lambda_tan": 0.005,
+  "pnfsurf_lambda_sv_proj": 0.1,
+  "pnfsurf_lambda_mv_proj": 0.05,
+  "pnfsurf_lambda_img": 0.05
+}

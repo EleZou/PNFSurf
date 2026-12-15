@@ -1,0 +1,48 @@
+{
+  "purpose": "PNFSurf indoor training and evaluation protocol (both backbones)",
+  "datasets": {
+    "replica": 8,
+    "scannetpp": 4,
+    "mushroom": 5
+  },
+  "split": "sort registered image names; indices0,8,16,... test; remaining views train",
+  "checkpoint_iteration": 30000,
+  "render_metrics": [
+    "PSNR",
+    "SSIM",
+    "LPIPS-VGG"
+  ],
+  "TSDF": {
+    "depth_source": "training-view plane_depth",
+    "max_depth_reconstruction_units": 15.0,
+    "voxel_size_reconstruction_units": 0.01,
+    "truncation_reconstruction_units": 0.04
+  },
+  "surface": {
+    "evaluated_mesh": "published mesh.ply (repaired Top-100 TSDF mesh in native coordinates)",
+    "alignment": "author-provided align_scale, align_transform, icp_transform",
+    "frustum_views": "train",
+    "maskmesh_thresh": 1.1,
+    "sample_points_per_surface": 200000,
+    "fscore_threshold_m": 0.05,
+    "sampling_seed": 0,
+    "distance_units": "cm",
+    "fscore_normal_units": "percent"
+  },
+  "aggregation": "scene arithmetic means per dataset; overall17 scenes equally weighted; Replica+ScanNet++12-scene subtotal separately",
+  "legacy_frustum_behavior": "bundled evaluate_quality.py uses model.eval=False and all registered camera frustums; select --cull-views reference only when reproducing that legacy behavior; never mix protocols in one mean",
+  "metrics_export": "PSNR, SSIM and LPIPS from held-out RGB renders. CD, F-score and NC from one evaluation of the published mesh.",
+  "camera_coordinate_inversion": "inverse_full_similarity_v2: R^-1*(p_GT-t)/scale",
+  "prior_implementation_issue": "translation was not divided by scale before camera projection",
+  "protocol_revision": 6,
+  "older_metrics_require_separate_reporting": true,
+  "mesh_postprocess": {
+    "enabled": true,
+    "repair": true,
+    "keep_clusters": 100,
+    "GT_access": false,
+    "final_mesh": "tsdf_fusion_repaired.ply",
+    "raw_mesh_retained": true,
+    "component_ranking": "descending triangle count, then component label for ties"
+  }
+}

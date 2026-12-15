@@ -1,0 +1,15 @@
+# Reference CUDA runtime: torch 2.0.0+cu118 / torchvision 0.15.1+cu118.
+# Install those two wheels first using setup.sh. Do not install a CPU-only torch.
+numpy==1.24.4
+scipy==1.10.1
+Pillow==10.4.0
+plyfile==1.0.3
+open3d==0.19.0
+trimesh==4.12.2
+opencv-python-headless==4.10.0.84
+lpips==0.1.4
+tqdm==4.67.1
+matplotlib==3.7.5
+triton==2.0.0
+pytest==8.3.5
+imageio==2.37.0

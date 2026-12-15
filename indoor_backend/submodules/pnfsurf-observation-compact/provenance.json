@@ -1,0 +1,39 @@
+{
+  "upstream_source": "branches/ambisur/submodules/diff-plane-rasterization-pnfsurf-ambisur",
+  "changes": [
+    "five geometry maps",
+    "omit unused RGB accumulation",
+    "omit unused observation count atomics",
+    "forward-only extension; main rasterizers untouched"
+  ],
+  "upstream_hashes": {
+    "rasterize_points.h": "9d51445b3bca2b439258a7e7c53c7ae90c0ea2cc88a9b79de0fe6f1f38e1e719",
+    "ext.cpp": "904c0122f5887ea8f2390011882fe05e857d01a85ae4ad1030852e34beea482a",
+    "cuda_rasterizer/forward.h": "a87cbed82d112b6ec0549b0b6065a8b047ff7634b1d03e2b042c1012fcb30c19",
+    "cuda_rasterizer/forward.cu": "56c3980212402e382662ae00881690a6edb0a3fa92c768f9904059906e387971",
+    "cuda_rasterizer/backward.h": "4172619058c0af219f2e97b801e866764aea3cd832e308aa8f458fd068bb4c5d",
+    "cuda_rasterizer/config.h": "cbda1bc9cbded37001262265140c5ac6842ce8d4900d6672dbee07f9b42adb79",
+    "cuda_rasterizer/auxiliary.h": "f3a1a046df7e68076ecb15f145aa682e51c7e69b0054d6cd59c3cadc217f918a",
+    "cuda_rasterizer/backward.cu": "c64ae844e27dc4b7689ff500c45588e6dc950f363b34f6eebb92eb8bf13b93d0",
+    "cuda_rasterizer/rasterizer.h": "055f44c7524c31c57074674ed071b91f14d97c9924de2bbf150b70cdc7f2a43c",
+    "cuda_rasterizer/rasterizer_impl.cu": "52676bfd378e0de62ddb810fb6daa2bdf6d4144ec22d327868ba88328a5431fc",
+    "cuda_rasterizer/rasterizer_impl.h": "0b5b0086db1c226874e35e7d4d3af481ee5b2319d0344af84586157dceb3a4ac",
+    "LICENSE.md": "cd5c95b3cfff3acc1bd412420c770f88809331c3db6872df11a970147aa8e81f",
+    "rasterize_points.cpp": "171b8e1a845512e135b5dbb5ba1092683dc1d61d7e9ccf84c0df35973daca17c"
+  },
+  "modified_hashes": {
+    "rasterize_points.h": "ea6d70ecfc85faefdf47e0f2181e43d766d4d1ae5b0c082fd93ec91bffdc5719",
+    "rasterize_points.cu": "5d308c08e4f1fc1f796a98635ffdc60dcbf9d2e588ed299f2a0ea9989bd20360",
+    "ext.cpp": "b5abb08e7cb63921fd1c4f0076b1e411bd832a0dcd4680cc400ddcd7359d613b",
+    "cuda_rasterizer/forward.h": "a87cbed82d112b6ec0549b0b6065a8b047ff7634b1d03e2b042c1012fcb30c19",
+    "cuda_rasterizer/forward.cu": "23fc11e6c07d06ae1b93dc58aa8483653e2436fe9e58620695a4743a4ffa1545",
+    "cuda_rasterizer/backward.h": "4172619058c0af219f2e97b801e866764aea3cd832e308aa8f458fd068bb4c5d",
+    "cuda_rasterizer/config.h": "11c3c58dcbf7591678fb349cc1be08fcb76a6421b0234a164eec9e57168fb340",
+    "cuda_rasterizer/auxiliary.h": "f3a1a046df7e68076ecb15f145aa682e51c7e69b0054d6cd59c3cadc217f918a",
+    "cuda_rasterizer/backward.cu": "c64ae844e27dc4b7689ff500c45588e6dc950f363b34f6eebb92eb8bf13b93d0",
+    "cuda_rasterizer/rasterizer.h": "055f44c7524c31c57074674ed071b91f14d97c9924de2bbf150b70cdc7f2a43c",
+    "cuda_rasterizer/rasterizer_impl.cu": "0b0634c00672995fd0dbd198fa48b616f5dfd0827b6626e29c6797457c02962e",
+    "cuda_rasterizer/rasterizer_impl.h": "0b5b0086db1c226874e35e7d4d3af481ee5b2319d0344af84586157dceb3a4ac",
+    "LICENSE.md": "cd5c95b3cfff3acc1bd412420c770f88809331c3db6872df11a970147aa8e81f"
+  }
+}

@@ -1,0 +1,569 @@
+{
+  "tnt": {
+    "scenes": {
+      "Barn": {
+        "ambisur": {
+          "max_depth": 20.0,
+          "voxel_size": 0.0017058980505804885,
+          "sdf_trunc_scale": 8.23045267489712,
+          "num_cluster": 1,
+          "cluster_start": 1,
+          "use_depth_filter": true,
+          "max_height": 200.0,
+          "command_line_voxel_size": 0.002,
+          "sdf_trunc": 0.014040313173501963,
+          "voxel_origin": "max(aabb_extent)/2048",
+          "bounds": [
+            [
+              -3.107576289308593,
+              2.643335986557811
+            ],
+            [
+              -0.9258455449840008,
+              0.6227458842338107
+            ],
+            [
+              -2.1648918102113397,
+              2.99821709901827
+            ]
+          ],
+          "depth_mode": "official_uint16_mm",
+          "smoothing_iterations": 16,
+          "taubin_lambda": 0.5,
+          "taubin_mu": -0.53,
+          "checkpoint": 30000,
+          "voxel_factor": 0.6075,
+          "trunc_factor": 1.25,
+          "volume_unit_resolution": 16,
+          "depth_sampling_stride": 4,
+          "component_policy": "official_top_k"
+        },
+        "pgsr": {
+          "max_depth": 20.0,
+          "voxel_size": 0.0017058980505804885,
+          "sdf_trunc_scale": 6.584362139917695,
+          "num_cluster": 1,
+          "cluster_start": 1,
+          "use_depth_filter": true,
+          "max_height": 200.0,
+          "command_line_voxel_size": 0.002,
+          "sdf_trunc": 0.01123225053880157,
+          "voxel_origin": "max(aabb_extent)/2048",
+          "bounds": [
+            [
+              -3.107576289308593,
+              2.643335986557811
+            ],
+            [
+              -0.9258455449840008,
+              0.6227458842338107
+            ],
+            [
+              -2.1648918102113397,
+              2.99821709901827
+            ]
+          ],
+          "depth_mode": "official_uint16_mm",
+          "smoothing_iterations": 16,
+          "taubin_lambda": 0.5,
+          "taubin_mu": -0.53,
+          "checkpoint": 30000,
+          "voxel_factor": 0.6075,
+          "trunc_factor": 1.0,
+          "volume_unit_resolution": 16,
+          "depth_sampling_stride": 4,
+          "component_policy": "official_top_k"
+        }
+      },
+      "Caterpillar": {
+        "ambisur": {
+          "max_depth": 20.0,
+          "voxel_size": 0.0029674823799367336,
+          "sdf_trunc_scale": 0.8,
+          "num_cluster": 2,
+          "cluster_start": 1,
+          "use_depth_filter": true,
+          "max_height": 200.0,
+          "command_line_voxel_size": 0.002,
+          "sdf_trunc": 0.002373985903949387,
+          "voxel_origin": "max(aabb_extent)/2048",
+          "bounds": [
+            [
+              -2.587355726179582,
+              2.2745674051087628
+            ],
+            [
+              -1.2166421249417283,
+              1.1909598701220148
+            ],
+            [
+              -1.516445518031749,
+              2.328439432745707
+            ]
+          ],
+          "depth_mode": "official_uint16_mm",
+          "smoothing_iterations": 0,
+          "taubin_lambda": 0.5,
+          "taubin_mu": -0.53,
+          "checkpoint": 30000,
+          "voxel_factor": 1.25,
+          "trunc_factor": 1.0,
+          "volume_unit_resolution": 16,
+          "depth_sampling_stride": 4,
+          "component_policy": "official_top_k"
+        },
+        "pgsr": {
+          "max_depth": 20.0,
+          "voxel_size": 0.0023502460449098934,
+          "sdf_trunc_scale": 1.01010101010101,
+          "num_cluster": 2,
+          "cluster_start": 1,
+          "use_depth_filter": true,
+          "max_height": 200.0,
+          "command_line_voxel_size": 0.002,
+          "sdf_trunc": 0.002373985903949387,
+          "voxel_origin": "max(aabb_extent)/2048",
+          "bounds": [
+            [
+              -2.587355726179582,
+              2.2745674051087628
+            ],
+            [
+              -1.2166421249417283,
+              1.1909598701220148
+            ],
+            [
+              -1.516445518031749,
+              2.328439432745707
+            ]
+          ],
+          "depth_mode": "official_uint16_mm",
+          "smoothing_iterations": 0,
+          "taubin_lambda": 0.5,
+          "taubin_mu": -0.53,
+          "checkpoint": 30000,
+          "voxel_factor": 0.9900000000000001,
+          "trunc_factor": 1.0,
+          "volume_unit_resolution": 16,
+          "depth_sampling_stride": 4,
+          "component_policy": "official_top_k"
+        }
+      },
+      "Courthouse": {
+        "ambisur": {
+          "max_depth": 20.0,
+          "voxel_size": 0.002177574225933525,
+          "sdf_trunc_scale": 2.6666666666666665,
+          "num_cluster": 1,
+          "cluster_start": 1,
+          "use_depth_filter": true,
+          "max_height": 1.7,
+          "command_line_voxel_size": 0.002,
+          "sdf_trunc": 0.0058068646024894005,
+          "voxel_origin": "max(aabb_extent)/2048",
+          "bounds": [
+            [
+              -4.324793864896523,
+              1.6214354880526236
+            ],
+            [
+              -3.09071235603258,
+              1.10035686734444
+            ],
+            [
+              -1.2809737983101035,
+              4.394460803166469
+            ]
+          ],
+          "depth_mode": "official_uint16_mm",
+          "smoothing_iterations": 0,
+          "taubin_lambda": 0.5,
+          "taubin_mu": -0.53,
+          "checkpoint": 30000,
+          "voxel_factor": 0.75,
+          "trunc_factor": 0.5,
+          "volume_unit_resolution": 4,
+          "depth_sampling_stride": 4,
+          "depth_consistency": "balanced",
+          "depth_offset": 0.0,
+          "component_policy": "official_top_k",
+          "minimum_component_faces": 50,
+          "consistency_reference_voxel_size": 0.0029034323012447003
+        },
+        "pgsr": {
+          "max_depth": 20.0,
+          "voxel_size": 0.0029034323012447003,
+          "sdf_trunc_scale": 2.0,
+          "num_cluster": 1,
+          "cluster_start": 1,
+          "use_depth_filter": true,
+          "max_height": 1.7,
+          "command_line_voxel_size": 0.002,
+          "sdf_trunc": 0.0058068646024894005,
+          "voxel_origin": "max(aabb_extent)/2048",
+          "bounds": [
+            [
+              -4.324793864896523,
+              1.6214354880526236
+            ],
+            [
+              -3.09071235603258,
+              1.10035686734444
+            ],
+            [
+              -1.2809737983101035,
+              4.394460803166469
+            ]
+          ],
+          "depth_mode": "official_uint16_mm",
+          "smoothing_iterations": 0,
+          "taubin_lambda": 0.5,
+          "taubin_mu": -0.53,
+          "checkpoint": 30000,
+          "voxel_factor": 1.0,
+          "trunc_factor": 0.5,
+          "volume_unit_resolution": 4,
+          "depth_sampling_stride": 4,
+          "depth_consistency": "balanced",
+          "depth_offset": 0.0,
+          "consistency_reference_voxel_size": 0.0029034323012447003,
+          "component_policy": "official_top_k"
+        }
+      },
+      "Ignatius": {
+        "ambisur": {
+          "max_depth": 20.0,
+          "voxel_size": 0.0014317325727331918,
+          "sdf_trunc_scale": 4.0,
+          "num_cluster": 1,
+          "cluster_start": 1,
+          "use_depth_filter": true,
+          "max_height": 200.0,
+          "command_line_voxel_size": 0.002,
+          "sdf_trunc": 0.005726930290932767,
+          "voxel_origin": "max(aabb_extent)/2048",
+          "bounds": [
+            [
+              -0.6105222780691022,
+              1.5416896543774659
+            ],
+            [
+              -1.1547346278705453,
+              1.7774536810870316
+            ],
+            [
+              -1.108609232642673,
+              1.0660576826376893
+            ]
+          ],
+          "depth_mode": "official_uint16_mm",
+          "smoothing_iterations": 16,
+          "taubin_lambda": 0.5,
+          "taubin_mu": -0.53,
+          "checkpoint": 30000,
+          "volume_unit_resolution": 16,
+          "depth_sampling_stride": 4,
+          "component_policy": "official_top_k"
+        },
+        "pgsr": {
+          "max_depth": 20.0,
+          "voxel_size": 0.0011453860581865534,
+          "sdf_trunc_scale": 12.500000000000002,
+          "num_cluster": 1,
+          "cluster_start": 1,
+          "use_depth_filter": true,
+          "max_height": 200.0,
+          "command_line_voxel_size": 0.002,
+          "sdf_trunc": 0.01431732572733192,
+          "voxel_origin": "max(aabb_extent)/2048",
+          "bounds": [
+            [
+              -0.6105222780691022,
+              1.5416896543774659
+            ],
+            [
+              -1.1547346278705453,
+              1.7774536810870316
+            ],
+            [
+              -1.108609232642673,
+              1.0660576826376893
+            ]
+          ],
+          "depth_mode": "official_uint16_mm",
+          "smoothing_iterations": 32,
+          "taubin_lambda": 0.5,
+          "taubin_mu": -0.53,
+          "checkpoint": 30000,
+          "voxel_factor": 0.8,
+          "trunc_factor": 2.5,
+          "volume_unit_resolution": 4,
+          "depth_sampling_stride": 1,
+          "depth_consistency": "weak",
+          "depth_offset": 0.0,
+          "component_policy": "official_top_k",
+          "minimum_component_faces": 50,
+          "consistency_reference_voxel_size": 0.0014317325727331918
+        }
+      },
+      "Meetingroom": {
+        "ambisur": {
+          "max_depth": 20.0,
+          "voxel_size": 0.004781698075345332,
+          "sdf_trunc_scale": 5.333333333333333,
+          "num_cluster": 1,
+          "cluster_start": 1,
+          "use_depth_filter": true,
+          "max_height": 200.0,
+          "command_line_voxel_size": 0.002,
+          "sdf_trunc": 0.025502389735175105,
+          "voxel_origin": "max(aabb_extent)/2048",
+          "bounds": [
+            [
+              -5.692937005228717,
+              5.230147481298809
+            ],
+            [
+              -2.490800619503794,
+              1.6073480240320475
+            ],
+            [
+              -6.926209595782179,
+              6.131013948627475
+            ]
+          ],
+          "depth_mode": "official_uint16_mm",
+          "smoothing_iterations": 0,
+          "taubin_lambda": 0.5,
+          "taubin_mu": -0.53,
+          "checkpoint": 30000,
+          "voxel_factor": 0.75,
+          "trunc_factor": 1.0,
+          "volume_unit_resolution": 16,
+          "depth_sampling_stride": 4,
+          "component_policy": "official_top_k"
+        },
+        "pgsr": {
+          "max_depth": 20.0,
+          "voxel_size": 0.0038731754410297192,
+          "sdf_trunc_scale": 8.23045267489712,
+          "num_cluster": 1,
+          "cluster_start": 1,
+          "use_depth_filter": true,
+          "max_height": 200.0,
+          "command_line_voxel_size": 0.002,
+          "sdf_trunc": 0.031877987168968884,
+          "voxel_origin": "max(aabb_extent)/2048",
+          "bounds": [
+            [
+              -5.692937005228717,
+              5.230147481298809
+            ],
+            [
+              -2.490800619503794,
+              1.6073480240320475
+            ],
+            [
+              -6.926209595782179,
+              6.131013948627475
+            ]
+          ],
+          "depth_mode": "official_uint16_mm",
+          "smoothing_iterations": 0,
+          "taubin_lambda": 0.5,
+          "taubin_mu": -0.53,
+          "checkpoint": 30000,
+          "voxel_factor": 0.6075,
+          "trunc_factor": 1.25,
+          "volume_unit_resolution": 16,
+          "depth_sampling_stride": 4,
+          "component_policy": "official_top_k"
+        }
+      },
+      "Truck": {
+        "ambisur": {
+          "max_depth": 20.0,
+          "voxel_size": 0.0018629334094549086,
+          "sdf_trunc_scale": 1.6460905349794237,
+          "num_cluster": 2,
+          "cluster_start": 1,
+          "use_depth_filter": true,
+          "max_height": 200.0,
+          "command_line_voxel_size": 0.002,
+          "sdf_trunc": 0.0030665570526006722,
+          "voxel_origin": "max(aabb_extent)/2048",
+          "bounds": [
+            [
+              -2.7264224194952686,
+              3.5538864242309085
+            ],
+            [
+              -0.45477703949281345,
+              1.4390816498784869
+            ],
+            [
+              -2.292695435229582,
+              2.7663292847268366
+            ]
+          ],
+          "depth_mode": "float32",
+          "smoothing_iterations": 0,
+          "taubin_lambda": 0.5,
+          "taubin_mu": -0.53,
+          "checkpoint": 30000,
+          "voxel_factor": 0.6075,
+          "trunc_factor": 1.0,
+          "volume_unit_resolution": 16,
+          "depth_sampling_stride": 4,
+          "component_policy": "official_top_k"
+        },
+        "pgsr": {
+          "max_depth": 20.0,
+          "voxel_size": 0.0018629334094549086,
+          "sdf_trunc_scale": 1.6460905349794237,
+          "num_cluster": 2,
+          "cluster_start": 1,
+          "use_depth_filter": true,
+          "max_height": 200.0,
+          "command_line_voxel_size": 0.002,
+          "sdf_trunc": 0.0030665570526006722,
+          "voxel_origin": "max(aabb_extent)/2048",
+          "bounds": [
+            [
+              -2.7264224194952686,
+              3.5538864242309085
+            ],
+            [
+              -0.45477703949281345,
+              1.4390816498784869
+            ],
+            [
+              -2.292695435229582,
+              2.7663292847268366
+            ]
+          ],
+          "depth_mode": "float32",
+          "smoothing_iterations": 0,
+          "taubin_lambda": 0.5,
+          "taubin_mu": -0.53,
+          "checkpoint": 30000,
+          "voxel_factor": 0.6075,
+          "trunc_factor": 1.0,
+          "volume_unit_resolution": 16,
+          "depth_sampling_stride": 4,
+          "component_policy": "official_top_k"
+        }
+      }
+    },
+    "postprocess": {
+      "final_filename": "mesh.ply"
+    }
+  },
+  "mip360": {
+    "schema": 1,
+    "dataset": "mip360",
+    "enabled": true,
+    "branches": [
+      "pgsr",
+      "ambisur"
+    ],
+    "scenes": [
+      "bicycle",
+      "bonsai",
+      "counter",
+      "flowers",
+      "garden",
+      "kitchen",
+      "room",
+      "stump",
+      "treehill"
+    ],
+    "checkpoint": 30000,
+    "training_views_only": true,
+    "render_resolution_divisor": {
+      "indoor": 1,
+      "outdoor": 2
+    },
+    "voxel_factor": 0.5,
+    "baseline_voxel_formula": "2 * camera_focus_radius / 1536",
+    "sdf_trunc_scale": 5.0,
+    "depth_dtype": "float32",
+    "depth_quantization": false,
+    "spatial_crop": false,
+    "alpha_cutoff": null,
+    "normal_angle_filter": false,
+    "volume_unit_resolution": 4,
+    "depth_sampling_stride": 4,
+    "tiles": [
+      2,
+      2,
+      2
+    ],
+    "halo_voxels": 16,
+    "smoothing_iterations": 0,
+    "decimation": false,
+    "hole_completion": {
+      "enabled": true,
+      "working_radius_factor": 0.8,
+      "max_hole_diameter_working_radius_factor": 0.65,
+      "max_planarity_error_voxels": 2,
+      "depth_tolerance": "max(3 * voxel_size, 0.0015 * z)",
+      "minimum_supporting_views": 3,
+      "minimum_support_per_sample": 2,
+      "minimum_supported_fraction": 0.95,
+      "maximum_free_space_conflict_fraction": 0.05,
+      "batch_proposals": 256,
+      "batch_samples": 8192,
+      "move_existing_vertices": false,
+      "delete_existing_faces": false
+    },
+    "floaters": {
+      "enabled": true,
+      "minimum_component_triangles": 50,
+      "connectivity": "shared_triangle_edge",
+      "top_k_limit": null,
+      "if_all_components_are_smaller": "retain all tied largest components"
+    },
+    "gap_completion": {
+      "enabled": true,
+      "after_fragment_cleanup": {
+        "pgsr": [
+          "garden"
+        ],
+        "ambisur": [
+          "bonsai",
+          "counter",
+          "garden",
+          "kitchen"
+        ]
+      }
+    },
+    "final_filename": "mesh.ply",
+    "GT_access": false,
+    "RGB_metrics_changed": false
+  },
+  "gap_completion": {
+    "schema": 1,
+    "enabled": true,
+    "datasets": [
+      "mip360",
+      "tnt"
+    ],
+    "branches": [
+      "pgsr",
+      "ambisur"
+    ],
+    "maximum_gap_voxels": 4.0,
+    "maximum_boundary_edge_voxels": 8.0,
+    "minimum_edge_direction_cosine": 0.9,
+    "minimum_surface_normal_cosine": 0.95,
+    "maximum_plane_offset_voxels": 1.0,
+    "minimum_neighboring_edge_pairs": 2,
+    "existing_vertices_moved": false,
+    "existing_faces_removed": false,
+    "require_original_manifold_boundary": true,
+    "support": "same independent training-depth and free-space predicates as hole completion",
+    "GT_access": false,
+    "before_small_fragment_cleanup": true
+  }
+}

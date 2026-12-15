@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "output_root": "../outputs",
+  "scenes": [
+    {
+      "dataset": "replica",
+      "name": "example_scene",
+      "source": "../../prepared/example_scene",
+      "seed_ply": "../../prepared/example_scene/seed.ply",
+      "prior_depth_scale": "auto",
+      "gt_mesh": "../../datasets/evaluation/example_scene/mesh.ply",
+      "alignment": "../../datasets/evaluation/example_scene/align_params.npz"
+    }
+  ]
+}

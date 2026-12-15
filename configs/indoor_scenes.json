@@ -1,0 +1,232 @@
+{
+  "schema": 1,
+  "initialization": {
+    "chunk_size": 110,
+    "backoff": [
+      96,
+      80,
+      64,
+      48,
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "max_points": 500000,
+    "seed": 42,
+    "confidence_percentile": 20.0,
+    "seed_mode": "merged"
+  },
+  "datasets": {
+    "replica": [
+      {
+        "name": "office0",
+        "views": 100,
+        "train_views": 87,
+        "test_views": 13,
+        "resolution": 1,
+        "ncc_scale": 1.0,
+        "data_device": "cpu",
+        "colmap_point_filter": "quality"
+      },
+      {
+        "name": "office1",
+        "views": 100,
+        "train_views": 87,
+        "test_views": 13,
+        "resolution": 1,
+        "ncc_scale": 1.0,
+        "data_device": "cpu",
+        "colmap_point_filter": "quality"
+      },
+      {
+        "name": "office2",
+        "views": 98,
+        "train_views": 85,
+        "test_views": 13,
+        "resolution": 1,
+        "ncc_scale": 1.0,
+        "data_device": "cpu",
+        "colmap_point_filter": "quality"
+      },
+      {
+        "name": "office3",
+        "views": 100,
+        "train_views": 87,
+        "test_views": 13,
+        "resolution": 1,
+        "ncc_scale": 1.0,
+        "data_device": "cpu",
+        "colmap_point_filter": "quality"
+      },
+      {
+        "name": "office4",
+        "views": 100,
+        "train_views": 87,
+        "test_views": 13,
+        "resolution": 1,
+        "ncc_scale": 1.0,
+        "data_device": "cpu",
+        "colmap_point_filter": "quality"
+      },
+      {
+        "name": "room0",
+        "views": 100,
+        "train_views": 87,
+        "test_views": 13,
+        "resolution": 1,
+        "ncc_scale": 1.0,
+        "data_device": "cpu",
+        "colmap_point_filter": "quality"
+      },
+      {
+        "name": "room1",
+        "views": 100,
+        "train_views": 87,
+        "test_views": 13,
+        "resolution": 1,
+        "ncc_scale": 1.0,
+        "data_device": "cpu",
+        "colmap_point_filter": "quality"
+      },
+      {
+        "name": "room2",
+        "views": 99,
+        "train_views": 86,
+        "test_views": 13,
+        "resolution": 1,
+        "ncc_scale": 1.0,
+        "data_device": "cpu",
+        "colmap_point_filter": "quality"
+      }
+    ],
+    "scannetpp": [
+      {
+        "name": "8b5caf3398",
+        "views": 274,
+        "train_views": 239,
+        "test_views": 35,
+        "resolution": 1,
+        "ncc_scale": 1.0,
+        "data_device": "cpu",
+        "colmap_point_filter": "quality"
+      },
+      {
+        "name": "b20a261fdf",
+        "views": 397,
+        "train_views": 347,
+        "test_views": 50,
+        "resolution": 1,
+        "ncc_scale": 1.0,
+        "data_device": "cpu",
+        "colmap_point_filter": "quality"
+      },
+      {
+        "name": "66c98f4a9b",
+        "views": 214,
+        "train_views": 187,
+        "test_views": 27,
+        "resolution": 1,
+        "ncc_scale": 1.0,
+        "data_device": "cpu",
+        "colmap_point_filter": "quality"
+      },
+      {
+        "name": "88cf747085",
+        "views": 226,
+        "train_views": 197,
+        "test_views": 29,
+        "resolution": 1,
+        "ncc_scale": 1.0,
+        "data_device": "cpu",
+        "colmap_point_filter": "quality"
+      }
+    ],
+    "mushroom": [
+      {
+        "name": "coffee_room",
+        "views": 135,
+        "train_views": 118,
+        "test_views": 17,
+        "resolution": 1,
+        "ncc_scale": 1.0,
+        "data_device": "cpu",
+        "colmap_point_filter": "quality"
+      },
+      {
+        "name": "classroom",
+        "views": 255,
+        "train_views": 223,
+        "test_views": 32,
+        "resolution": 1,
+        "ncc_scale": 1.0,
+        "data_device": "cpu",
+        "colmap_point_filter": "quality"
+      },
+      {
+        "name": "honka",
+        "views": 142,
+        "train_views": 124,
+        "test_views": 18,
+        "resolution": 1,
+        "ncc_scale": 1.0,
+        "data_device": "cpu",
+        "colmap_point_filter": "quality"
+      },
+      {
+        "name": "kokko",
+        "views": 135,
+        "train_views": 118,
+        "test_views": 17,
+        "resolution": 1,
+        "ncc_scale": 1.0,
+        "data_device": "cpu",
+        "colmap_point_filter": "quality"
+      },
+      {
+        "name": "vr_room",
+        "views": 186,
+        "train_views": 162,
+        "test_views": 24,
+        "resolution": 1,
+        "ncc_scale": 1.0,
+        "data_device": "cpu",
+        "colmap_point_filter": "quality"
+      }
+    ]
+  },
+  "recipes": {
+    "replica": {
+      "pgsr": {
+        "path": "configs/scenes/replica/pgsr.method.json",
+        "sha256": "7e6949720a560cc8fff550f49a817e022b7337e4383ac7761ca1501b806ad3c6"
+      },
+      "ambisur": {
+        "path": "configs/scenes/replica/ambisur.method.json",
+        "sha256": "9da16567846ebf245798d53935fd735fe89011738d9f5228391d1c8b1cfc76ca"
+      }
+    },
+    "scannetpp": {
+      "pgsr": {
+        "path": "configs/scenes/scannetpp/pgsr.method.json",
+        "sha256": "7e6949720a560cc8fff550f49a817e022b7337e4383ac7761ca1501b806ad3c6"
+      },
+      "ambisur": {
+        "path": "configs/scenes/scannetpp/ambisur.method.json",
+        "sha256": "9da16567846ebf245798d53935fd735fe89011738d9f5228391d1c8b1cfc76ca"
+      }
+    },
+    "mushroom": {
+      "pgsr": {
+        "path": "configs/scenes/mushroom/pgsr.method.json",
+        "sha256": "7e6949720a560cc8fff550f49a817e022b7337e4383ac7761ca1501b806ad3c6"
+      },
+      "ambisur": {
+        "path": "configs/scenes/mushroom/ambisur.method.json",
+        "sha256": "9da16567846ebf245798d53935fd735fe89011738d9f5228391d1c8b1cfc76ca"
+      }
+    }
+  }
+}
